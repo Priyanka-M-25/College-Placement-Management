@@ -1,0 +1,409 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: 0;
+  list-style: none;
+  appearance: none;
+}
+
+body {
+  background: #fff;
+  font-family: sans-serif;
+  width: 100%;
+  height: 100%;
+  font-size: 0.88rem;
+  user-select: none;
+  overflow-x: hidden;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 16rem auto;
+  width: 96%;
+  gap: 1.8rem;
+  margin: 0 auto;
+}
+
+a {
+  color: #4E4E4E;
+}
+
+h1 {
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: rgba(78, 78, 158, 0.868);
+}
+
+h2 {
+  font-size: 0.89rem;
+  color: rgba(78, 78, 158, 0.868);
+}
+
+h3 {
+  font-size: 0.87rem;
+  color: white;
+}
+
+.profile-photo {
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.text-muted {
+  color: #4E4E4E;
+}
+
+.success {
+  color: #8a2be2;
+}
+
+.danger {
+  color: whitesmoke;
+  height: 15%;
+}
+
+/* aside */
+
+aside {
+  height: 100vh;
+}
+
+aside .top {
+  background: linear-gradient(#141e30, #243b55);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.8rem;
+  padding: 2rem;
+  font size:12px;
+}
+
+aside .logo {
+  display: flex;
+  gap: 1rem;
+}
+
+.dashboard-title {
+  margin-right: 1rem;
+  color: #fff;
+}
+
+.close {
+  margin-left: auto;
+  color: #fff;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.sidebar a:last-child {
+  margin-top: auto;
+}
+
+aside .sidebar {
+  background: linear-gradient(#243b55, #141e30);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: relative;
+  top: 1rem;
+}
+
+aside .sidebar a {
+  display: flex;
+  margin-left: 1rem;
+  gap: 1rem;
+  align-items: center;
+  height: 2.5rem;
+  transition: all .1s ease-in;
+}
+
+aside .sidebar a span {
+  font-size: 1.6rem;
+  transition: all .1s ease-in;
+}
+
+aside .sidebar a.active {
+  background: rgb(145, 145, 255);
+  color: paleturquoise;
+  margin-left: 0px;
+  border-left: 5px solid paleturquoise;
+}
+
+aside .sidebar a.active::before {
+  content: '';
+  width: 6px;
+  height: 100%;
+  background-color: aliceblue;
+}
+
+aside .sidebar a:hover {
+  color: #03e9f4;
+}
+
+/* main */
+
+main {
+  margin-top: 1.4rem;
+  width: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.6rem;
+}
+
+main input {
+  background-color: transparent;
+  border: 0;
+  outline: 0;
+  color: linear-gradient(#141e30, #243b55);
+}
+
+main .date {
+  display: inline-block;
+  background-color: #fff;
+  border-radius: 5px;
+  margin-top: 1rem;
+  padding: 0.5rem 1.6rem;
+}
+
+main .insights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6;
+}
+
+main .insights>div {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 2rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: all .3s ease;
+}
+
+main .insights>div:hover {
+  box-shadow: none;
+}
+
+main .insights>div span {
+  background-color: orange;
+  padding: 0.5rem;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 2rem;
+}
+
+main .insights>div.placed span {
+  background-color: green;
+  padding: 0.5rem;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 2rem;
+}
+
+main .insights>div.total span {
+  background-color: skyblue;
+  padding: 0.5rem;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 2rem;
+}
+
+main .insights>div.company span {
+  background-color: plum;
+  padding: 0.5rem;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 2rem;
+}
+
+main .recent_vacancy {
+  grid-column: span 2;
+  background: linear-gradient(#fff, #f0f0f0);
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+main .recent_vacancy table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+main .recent_vacancy th,
+main .recent_vacancy td {
+  padding: 0.5rem;
+  border: 1px solid rgba(78, 78, 158, 0.868);
+}
+
+main .recent_vacancy th {
+  background-color: rgba(78, 78, 158, 0.868);
+  color: white;
+}
+
+main .recent_vacancy tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+main .insights > div .middle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+main .insights > div .middle h1 {
+  font-size: 1.6rem;
+}
+
+main .insights .progress {
+  position: relative;
+  height: 150px;
+  width: 200px;
+  border-radius: 50px;
+}
+
+main .insights svg {
+  
+  height: 150;
+  position: absolute;
+  top: 0;
+}
+
+main .insights svg circle {
+  fill: none;
+  stroke: #8a2be2;
+  transform: rotate(270, 80, 80);
+  stroke-width: 5;
+}
+
+main .insights .total svg circle {
+  stroke-dashoffset: 10;
+  stroke-dasharray: 200;
+}
+
+main .insights .placed svg circle {
+  stroke-dashoffset: 10;
+  stroke-dasharray: 150;
+}
+
+main .insights .placement svg circle {
+  stroke-dashoffset: 10;
+  stroke-dasharray: 200;
+}
+
+main .insights .company svg circle {
+  stroke-dashoffset: 10;
+  stroke-dasharray: 200;
+}
+
+main .insights .total svg circle {
+  stroke: skyblue;
+}
+
+main .insights .placed svg circle {
+  stroke: green;
+}
+
+main .insights .placement svg circle {
+  stroke: orange;
+}
+
+main .insights .company svg circle {
+  stroke: plum;
+}
+
+main .insights .progress .number {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  right: 10%;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  transform: translate(-25%, -30%);
+  justify-content: center;
+  align-items: center;
+}
+
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.content th,
+.content td {
+  padding: 0.5rem;
+  border: 1px solid rgba(78, 78, 158, 0.868);
+  text-align: left;
+}
+
+.content th {
+  background-color: rgba(78, 78, 158, 0.868);
+  color: white;
+}
+
+.content tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.content {
+  display: none;
+}
+
+.content.active {
+  display: block;
+}
+
+.date {
+  margin-top: 1rem;
+}
+
+.add-button {
+    background-color: rgba(78, 78, 158, 0.868);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    position: absolute;
+    top: 3rem; /* Adjust the top value */
+    right: 3rem;
+}
+
+/* Add a container with position: relative; */
+.container {
+    position: relative;
+}
+
+
+.add-button:hover {
+    background-color: rgba(78, 78, 158, 0.868);
+}
+
+.sidebar a.active {
+      background-color:rgba(78, 78, 158, 0.868); /*  background color  */
+    }
+
+
+/*   media query   */
+
+
+
+
+

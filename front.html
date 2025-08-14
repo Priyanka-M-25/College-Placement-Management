@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>CPMS</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+       font-family: sans-serif;
+      overflow-x: hidden; /* Hide horizontal scrollbar */
+    }
+
+    .full-page {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(#141e30, #243b55);
+      background-position: center;
+      background-size: cover;
+      background-attachment: fixed; /* Fixed background while scrolling */
+      position: fixed; /* Fixed position for the background */
+      z-index: -1; /* Set a negative z-index to be below other elements */
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      padding-left: 50px;
+      padding-right: 30px;
+      position: fixed; /* Fixed position for the navbar */
+      width: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: 1000; /* Set a high z-index to ensure it's above other elements */
+    }
+
+    .navbar a {
+      color: white;
+      font-size: 18px;
+      text-decoration: none;
+    }
+
+    .logo img {
+      width: 80px; /* Adjust the width of the logo */
+      height: auto;
+      margin-right: 10px; /* Adjust the margin as needed */
+    }
+
+    .logo h1 {
+      color: white;
+      font-size: 24px;
+      margin: 0;
+    }
+
+    nav {
+      flex: 1;
+      text-align: right;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      display: inline-block;
+      position: relative;
+      margin-right: 70px;
+    }
+
+nav ul li a {
+      margin-right: 60px; /* Adjust the margin for the LOGIN button */
+    }
+
+    nav ul li ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: rgba(0, 0, 0, 0.8); /* Transparent background */
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+      border-radius: 5px;
+      padding: 10px;
+    }
+
+    nav ul li:hover ul {
+      display: block;
+    }
+
+    nav ul li ul li {
+      display: block;
+      margin-right: 0;
+    }
+
+    nav ul li ul li a {
+      margin-right: 0;
+      color: white; /* Adjust the color of dropdown links if needed */
+      transition: background-color 0.3s ease; /* Add transition effect */
+    }
+
+    nav ul li ul li a:hover {
+      background-color: #03e9f4; /* Change the background color on hover */
+    }
+
+    .content {
+      padding-top: 180px; /* Adjust padding to make content visible below fixed navbar */
+      text-align: center;
+      color: white;
+    }
+
+    #slideset2 {
+      height: 400px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #slideset2 > * {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      animation: 12s autoplay2 infinite ease-in-out;
+    }
+
+    @keyframes autoplay2 {
+      0% {
+        top: 100%;
+      }
+      4% {
+        top: 0%;
+      }
+      33.33% {
+        top: 0%;
+      }
+      37.33% {
+        top: -100%;
+      }
+      100% {
+        top: -100%;
+      }
+    }
+
+    #slideset2 > *:nth-child(1) {
+      animation-delay: 0s;
+    }
+
+    #slideset2 > *:nth-child(2) {
+      animation-delay: 4s;
+    }
+
+    #slideset2 > *:nth-child(3) {
+      animation-delay: 8s;
+    }
+
+    #slideset2 img {
+      width: 100%;
+      height: 400px;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="full-page"></div>
+  <div class="navbar">
+    <div class="logo">
+      <div style="display: flex; align-items: center;">
+        <h1 style="margin-left: 10px;">COLLEGE PLACEMENT MANAGEMENT SYSTEM</h1>
+</div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href='#'>HOME</a></li>
+        <li>
+          <a href='#'>LOGIN</a>
+          <!-- Add the dropdown menu here for LOGIN -->
+          <ul>
+            <li><a href='admin_login.php'>ADMIN</a></li>
+            <li><a href='company_login.html'>COMPANY</a></li>
+            <li><a href='login.html'>STUDENT</a></li>
+          </ul>
+        </li>
+       
+      </ul>
+    </nav>
+  </div>
+  <div class="content">
+    <div id="slideset2">
+      <img src="front1.png" alt="Image 1">
+      <img src="front2.jpg" alt="Image 2">
+      <img src="front6.jpg" alt="Image 3">
+    </div>
+<br><br><br>
+    <p><h3<font="Instrument Serif>Welcome to our dynamic placement platform, where career aspirations meet limitless possibilities.<br> At<font color="red"> COLLEGE PLACEMENT MANAGEMENT SYSTEM </font>, we are not merely guiding you;<br> we actively shape pathways that seamlessly connect talented individuals with their dream careers. </p>
+    <p>Join us on a journey where every click propels you closer to your professional peak.<br><font color="cyan">"Your dream career awaits", and with our platform, you're equipped to explore,<br> connect with industry leaders, and thrive in a world of boundless potential.</font><br></p></h3></font><br> <br>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
