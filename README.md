@@ -40,3 +40,4 @@ A web-based platform for managing college placements with separate logins for Ad
 - **Development Tools:**
     VS Code 
 
+![App Screenshot](output/front.png)
